@@ -1,0 +1,37 @@
+{
+	"schemaVersion": 1,
+	"id": "like-moth-to-a-flame",
+	"version": "${version}",
+	"name": "like moth to a flame",
+	"description": "a mod that adds solid light to the world of apostasy",
+	"authors": [
+		"canedeplastique"
+	],
+	"contact": {
+		"homepage": "not made yet",
+		"sources": "not made yet"
+	},
+	"license": "MIT",
+	"icon": "assets/like-moth-to-a-flame/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.canedeplastique.likemothtoaflame.LikeMothToAFlame"
+		],
+		"fabric-datagen": [
+			"net.canedeplastique.likemothtoaflame.LikeMothToAFlameDataGenerator"
+		],
+		"client": [
+			"net.canedeplastique.likemothtoaflame.LikeMothToAFlameClient"
+		]
+	},
+	"mixins": [
+		"like-moth-to-a-flame.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.19.2",
+		"minecraft": "~1.21.1",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
